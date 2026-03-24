@@ -2,7 +2,7 @@
 
 ## Phase 1: Core Multitenancy & Hierarchy
 - Define the `Company` model and associations (User, Room).
-- Add `Subscription` model to manage company access and limits.
+- Add `Subscription` model to manage company access and limits, incorporating per-user pricing structure (rate * user count + tax).
 - Update `UserProfile` with new roles (`Manager`, `Superadmin`, `IT Manager`, `HR/Admin`) and custom fields support.
 - Apply middleware/permissions to ensure data isolation per company.
 - Implement vendor tools (Superadmin) to create companies, set server connection IDs, and manage subscription expiry/activation.

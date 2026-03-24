@@ -18,7 +18,7 @@ Provide fine-grained access control, vendor/subscription management, enhanced us
 ### Active (New Features)
 - [ ] 1. Approval workflow hierarchy for bookings (Manager -> Admin)
 - [ ] 2. Company creation page with server connection ID
-- [ ] 3. Subscription system with expiry (block app if expired)
+- [ ] 3. Subscription system with expiry and per-user pricing (e.g., rate * users + tax)
 - [ ] 4. Vendor subscription control (activate/deactivate with dates)
 - [ ] 5. Employee profile with custom fields
 - [ ] 6. Conference room registration with location
