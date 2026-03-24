@@ -24,7 +24,7 @@ Provide fine-grained access control, vendor/subscription management, enhanced us
 - [ ] 6. Conference room registration with location
 - [ ] 7. Email settings (Gmail, Outlook) + SSO (Active Directory)
 - [ ] 8. API documentation for third-party integrations
-- [ ] 9. Payment integration for subscription auto-renewal
+- [ ] 9. Payment integration (Razorpay) for subscription auto-renewal (INR for India, USD otherwise)
 - [ ] 10. FAQ page for troubleshooting
 
 ### Out of Scope

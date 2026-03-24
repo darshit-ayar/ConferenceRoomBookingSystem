@@ -16,7 +16,8 @@ Extend existing conference room booking system to support multi-tenancy (compani
 - [ ] Company-specific frontend dashboard and URL routing if needed.
 
 ### 3. Subscriptions & Billing
-- [ ] Payment gateway integration for auto-renewal.
+- [ ] Payment gateway integration (Razorpay) for auto-renewal.
+- [ ] Multi-currency logic: Process payments in INR if in India, else USD.
 - [ ] Subscription tracking (status, expiry date, plan type).
 - [ ] Block app access for users if company subscription has expired.
 - [ ] Vendor portal / Superadmin tool to activate/deactivate companies with date bounds.

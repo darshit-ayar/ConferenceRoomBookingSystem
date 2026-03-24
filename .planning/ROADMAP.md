@@ -13,7 +13,8 @@
 - Add enhanced conference room registration flow (including specific location data). 
 
 ## Phase 3: Billing & Integrations
-- Integrate payment gateway (Stripe/PayPal) for automated subscription renewals.
+- Integrate payment gateway (Razorpay) for automated subscription renewals.
+   - Implement multi-currency logic: Process in INR for India, USD otherwise.
 - Implement company-specific or global email settings (Gmail/Outlook SMTP).
 - Setup Active Directory SSO (SAML/OAuth).
 - Build and expose public API documentation (Swagger/Redoc) for third-party integrations.
