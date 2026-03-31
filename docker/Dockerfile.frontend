@@ -1,0 +1,19 @@
+# Frontend (Vite build → Nginx)
+FROM node:20-alpine AS builder
+WORKDIR /app
+
+ARG VITE_API_URL=/api
+ENV VITE_API_URL=${VITE_API_URL}
+
+COPY app/package*.json ./
+# Use npm install to allow lockfile updates inside container when versions drift
+RUN npm install --no-audit --prefer-offline
+COPY app/ .
+RUN npm run build
+
+FROM nginx:1.25-alpine AS frontend
+WORKDIR /usr/share/nginx/html
+COPY docker/nginx.conf /etc/nginx/conf.d/default.conf
+COPY --from=builder /app/dist/ .
+EXPOSE 80
+CMD ["nginx", "-g", "daemon off;"]

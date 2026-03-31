@@ -1,0 +1,11 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Frontend build output
+app/dist/
+
+# Local scratch files
+tmp/

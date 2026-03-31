@@ -1,0 +1,22 @@
+# ─── Core Framework ───────────────────────────────────────────────────────────
+Django==6.0.3
+djangorestframework==3.17.0
+djangorestframework_simplejwt==5.5.1
+
+# ─── Django Extensions ────────────────────────────────────────────────────────
+django-cors-headers==4.9.0
+whitenoise==6.11.0
+
+# ─── Environment & Config ────────────────────────────────────────────────────
+python-dotenv==1.1.1
+
+# ─── Production Server ───────────────────────────────────────────────────────
+gunicorn==23.0.0
+
+# ─── JWT / Auth Dependencies ─────────────────────────────────────────────────
+PyJWT==2.10.1
+
+# ─── Core Python Dependencies (pulled transitively, pinned for stability) ────
+asgiref==3.9.1
+sqlparse==0.5.3
+pillow==11.3.0

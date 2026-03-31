@@ -1,0 +1,31 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.backend
+    environment:
+      - DJANGO_SETTINGS_MODULE=confroom.settings
+      - SQLITE_PATH=/data/db.sqlite3
+      - SECRET_KEY=TeE7QVtINIVk2oTdyfeTaDYDG-k_CC3H4GAv-7x4jvAjYLZNgXWZsR6oheGJqmz0
+      - DEBUG=false
+      - ALLOWED_HOSTS=localhost,127.0.0.1
+    ports:
+      - "8000:8000"
+    volumes:
+      - backend_data:/data
+      - backend_media:/app/backend/media
+
+  frontend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.frontend
+      args:
+        VITE_API_URL: /api
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+
+volumes:
+  backend_data:
+  backend_media:
